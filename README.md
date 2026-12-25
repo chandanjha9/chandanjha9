@@ -1,61 +1,34 @@
 # 👋 Hi, I'm Chandan Jha
 
-### Software Tester | Manual Testing | API Testing | Android & iOS Testing
+### Software Tester | Manual Testing | Automation Testing | API Testing
 
-Welcome to my GitHub profile!
-
-I'm a Software Tester with 1–2 years of experience and an interest in delivering reliable, user-friendly software through structured testing and quality assurance.
+Software Tester with **1.5+ years of experience** in testing web and mobile applications, ensuring software quality and reliability.
 
 ## 🚀 About Me
+- 🧪 1.5+ Years of Software Testing Experience
+- 🌐 Web Application Testing
+- 📱 Android & iOS Application Testing
+- 🔌 API Testing
+- 🤖 Automation Testing
 
-- 💼 Role: Software Tester
-- 🧪 Experience: 1–2 Years
-- 🌐 Interested in Web Application Testing
-- 📱 Experienced in Android & iOS Application Testing
-- 🔌 Interested in API Testing
-- 🐞 Focused on identifying, documenting and reporting software defects.
-- 📚 Continuously learning new testing techniques and tools.
+## 🛠️ Skills & Tools
 
-## 🛠️ Skills & Expertise
-
-### Software Testing
-- Manual Testing
-- Functional Testing
-- Regression Testing
-- UI Testing
-- Mobile Application Testing
-- Android Testing
-- iOS Testing
-
-### API Testing
-- REST API Testing
-- API Request & Response Validation
-- HTTP Methods
-- Status Code Validation
-
-### Platforms
-- Web Applications
-- Android Applications
-- iOS Applications
+- **Manual Testing:** Functional, Regression, UI Testing
+- **Automation Testing:** Selenium, WebDriver, Appium
+- **API Testing:** Postman, REST API Testing
+- **Bug Tracking:** Jira
+- **Platforms:** Web, Android & iOS
 
 ## 📂 Projects
 
-### GrowMeSMM
-A web application project.
-[View Repository](https://github.com/chandanjha9/growmesmm)
-
-### Home Tuition Marketplace
-[View Repository](https://github.com/chandanjha9/home-tuition-marketplace)
-
-### PDF Library
-[View Repository](https://github.com/chandanjha9/PDF-Library)
-
-### Email Sender
-[View Repository](https://github.com/chandanjha9/emailsender)
+- [GrowMeSMM](https://github.com/chandanjha9/growmesmm)
+- [Home Tuition Marketplace](https://github.com/chandanjha9/home-tuition-marketplace)
+- [PDF Library](https://github.com/chandanjha9/PDF-Library)
+- [Email Sender](https://github.com/chandanjha9/emailsender)
 
 ## 🎯 Career Goal
 
-To contribute to software quality by identifying defects, improving application reliability and delivering better user experiences.
+Passionate about improving software quality through effective testing, automation and continuous learning.
 
 ## 📫 Connect With Me
 
